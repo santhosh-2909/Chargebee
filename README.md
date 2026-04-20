@@ -1,8 +1,8 @@
 # Chargebee
 
-This repository contains the extracted Python files in `extracted/`:
+This repository contains the Python files directly in the repository root:
 
-- `extracted/Python_Fundamentals.py.py`
-- `extracted/NLP_Basics.py.py`
-- `extracted/OOP_Concepts.py.py`
-- `extracted/Calculator.py.py`
+- `Python_Fundamentals.py.py`
+- `NLP_Basics.py.py`
+- `OOP_Concepts.py.py`
+- `Calculator.py.py`
